@@ -1,6 +1,6 @@
 import { Footer, Navbar } from "../components";
 import ConditionalHero from "../components/ConditionalHero";
-import AlertsFinal from "../components/Alerts/AlertsFinal";
+import AlertsFinal from "../components/Alerts/AlertsFinal"; 
 
 export default function AlertsPage() {
   return (
